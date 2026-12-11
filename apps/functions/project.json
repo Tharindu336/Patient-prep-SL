@@ -1,0 +1,14 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "functions",
+  "projectType": "application",
+  "sourceRoot": "apps/functions/src",
+  "tags": ["scope:backend", "type:app"],
+  "implicitDependencies": ["shared"],
+  "targets": {
+    "build": { "command": "npm run build", "options": { "cwd": "{projectRoot}" }, "outputs": ["{projectRoot}/lib"], "cache": true },
+    "typecheck": { "command": "tsc --noEmit -p tsconfig.json", "options": { "cwd": "{projectRoot}" }, "cache": true },
+    "serve": { "command": "npm run serve", "options": { "cwd": "{projectRoot}" }, "dependsOn": ["build"], "continuous": true },
+    "deploy": { "command": "firebase deploy --only functions", "dependsOn": ["build"] }
+  }
+}

@@ -1,0 +1,21 @@
+# Files EAS Build should not upload (mirrors .gitignore; EAS reads this instead when present)
+node_modules/
+.nx/
+.expo/
+dist/
+web-build/
+apps/mobile/android/
+apps/mobile/ios/
+apps/functions/lib/
+.wrangler/
+.dev.vars*
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.apk
+*.aab
+*.log
+play-service-account*.json
+google-services.json

@@ -1,0 +1,34 @@
+{
+  "name": "patientprepsl",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PatientPrep SL monorepo: Expo mobile app, Firebase Functions, Cloudflare Worker and shared code, orchestrated with Nx.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "nx run mobile:start",
+    "android": "nx run mobile:android",
+    "web": "nx run mobile:web",
+    "worker": "nx run ai-coach-worker:dev",
+    "dev:all": "nx run-many -t dev start -p ai-coach-worker mobile --parallel=2",
+    "typecheck": "nx run-many -t typecheck",
+    "test": "nx run-many -t test",
+    "lint:all": "nx run-many -t typecheck test",
+    "doctor": "nx run mobile:doctor",
+    "build:apk": "nx run mobile:build-apk",
+    "build:aab": "nx run mobile:build-aab",
+    "functions:build": "nx run functions:build",
+    "functions:deploy": "nx run functions:deploy",
+    "worker:deploy": "nx run ai-coach-worker:deploy",
+    "graph": "nx graph"
+  },
+  "devDependencies": {
+    "nx": "^23.0.1",
+    "typescript": "~5.9.2"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "ai-coach-worker",
+  "projectType": "application",
+  "sourceRoot": "apps/ai-coach-worker/src",
+  "tags": ["scope:backend", "type:app"],
+  "targets": {
+    "dev": { "command": "wrangler dev", "options": { "cwd": "{projectRoot}" }, "continuous": true },
+    "deploy": { "command": "wrangler deploy", "options": { "cwd": "{projectRoot}" }, "dependsOn": ["typecheck", "test"] },
+    "test": { "command": "vitest run", "options": { "cwd": "{projectRoot}" }, "cache": true },
+    "typecheck": { "command": "tsc --noEmit -p tsconfig.json", "options": { "cwd": "{projectRoot}" }, "cache": true },
+    "typegen": { "command": "wrangler types", "options": { "cwd": "{projectRoot}" }, "outputs": ["{projectRoot}/worker-configuration.d.ts"] }
+  }
+}

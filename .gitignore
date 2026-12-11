@@ -1,0 +1,45 @@
+# dependencies
+node_modules/
+
+# expo / metro
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+apps/mobile/android/
+apps/mobile/ios/
+
+# nx
+.nx/cache/
+.nx/workspace-data/
+
+# firebase functions build
+apps/functions/lib/
+
+# cloudflare
+.wrangler/
+.dev.vars*
+
+# env & secrets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+google-services.json
+play-service-account*.json
+
+# builds & logs
+*.apk
+*.aab
+*.log
+npm-debug.*
+*.orig.*
+
+# local release copies
+release/

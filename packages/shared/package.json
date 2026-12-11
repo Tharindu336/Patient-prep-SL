@@ -1,0 +1,11 @@
+{
+  "name": "@patientprep/shared",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Types, AI coach prompt rules and helpers shared by the mobile app, Firebase Functions and the Cloudflare Worker.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  }
+}

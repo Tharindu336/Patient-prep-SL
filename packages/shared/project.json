@@ -1,0 +1,10 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "shared",
+  "projectType": "library",
+  "sourceRoot": "packages/shared/src",
+  "tags": ["scope:shared", "type:lib"],
+  "targets": {
+    "typecheck": { "command": "tsc --noEmit -p tsconfig.json", "options": { "cwd": "{projectRoot}" }, "cache": true }
+  }
+}

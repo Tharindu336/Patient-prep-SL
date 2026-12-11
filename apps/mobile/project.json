@@ -1,0 +1,18 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "mobile",
+  "projectType": "application",
+  "sourceRoot": "apps/mobile",
+  "tags": ["scope:mobile", "type:app"],
+  "targets": {
+    "start": { "command": "expo start", "options": { "cwd": "{projectRoot}" }, "continuous": true },
+    "android": { "command": "expo start --android", "options": { "cwd": "{projectRoot}" }, "continuous": true },
+    "web": { "command": "expo start --web", "options": { "cwd": "{projectRoot}" }, "continuous": true },
+    "typecheck": { "command": "tsc --noEmit -p tsconfig.json", "options": { "cwd": "{projectRoot}" }, "cache": true },
+    "doctor": { "command": "npx expo-doctor", "options": { "cwd": "{projectRoot}" } },
+    "export": { "command": "expo export --platform android --output-dir dist", "options": { "cwd": "{projectRoot}" }, "outputs": ["{projectRoot}/dist"], "dependsOn": ["typecheck"] },
+    "build-apk": { "command": "eas build --platform android --profile preview", "options": { "cwd": "{projectRoot}" }, "dependsOn": ["typecheck"] },
+    "build-aab": { "command": "eas build --platform android --profile production", "options": { "cwd": "{projectRoot}" }, "dependsOn": ["typecheck"] },
+    "submit": { "command": "eas submit --platform android --profile production", "options": { "cwd": "{projectRoot}" } }
+  }
+}
