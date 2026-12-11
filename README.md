@@ -8,6 +8,20 @@ PatientPrep SL is a mobile MVP that helps patients prepare for doctor consultati
 
 The product is designed as **preparation support**, not medical diagnosis. It helps patients remember important details and communicate clearly with healthcare professionals.
 
+## Download the Android app
+
+**[Download PatientPrep SL 1.1.1 (APK, 75 MB)](https://expo.dev/artifacts/eas/2DdABr_RgIgc6Y0rg-3LliEn_0C6rMdICIMaeyfYdtg.apk)**
+
+Works on Android 7.0 and newer.
+
+1. Open the link on your Android phone and download the file.
+2. Tap the downloaded file. If Android blocks it, tap **Settings**, turn on **Allow from this source**, and go back.
+3. Tap **Install**, then open PatientPrep SL and create an account.
+
+Installing a newer version over an older one keeps your saved data.
+
+> Expo download links expire after a while. If this link stops working, build a new APK with `npm run build:apk` (see [docs/ANDROID_RELEASE.md](docs/ANDROID_RELEASE.md)) and update the link here.
+
 ---
 
 ## Executive Summary
